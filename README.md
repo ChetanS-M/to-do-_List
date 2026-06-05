@@ -28,6 +28,3 @@ A simple web-based To-Do List application built with HTML, CSS, and JavaScript.
 - Tasks are saved locally in the browser and remain after refresh
 - No backend required
 
-## License
-
-This project is available under the MIT License.
